@@ -698,8 +698,8 @@ function handler(req: Request): Guardrails&lt;Response&gt; {
           On main, not released
         </h3>
         <p class="z-section-intro">
-          This change is in the zttp repository on main. No release carries it
-          yet. The v0.27.0 download does not include it.
+          These changes are in the zttp repository on main. No release carries them
+          yet. The v0.27.0 download does not include them.
         </p>
         <div class="z-detail-grid" aria-labelledby="development" role="group">
           <details class="z-page-detail">
@@ -729,6 +729,30 @@ function handler(req: Request): Guardrails&lt;Response&gt; {
                 A suite is only as strong as its rows. The command
                 <code>zttp gen-tests</code> writes rows that check the status
                 code of each proven path.
+              </p>
+            </div>
+          </details>
+          <details class="z-page-detail">
+            <summary>Required properties in zttp.json</summary>
+            <div>
+              <p>
+                A project can list proof properties in
+                <code>requiredProperties</code> in <code>zttp.json</code>.
+                <code>zttp expert</code> applies no change set whose candidate
+                does not prove every listed property. The rule holds with
+                <code>--yes</code> too.
+              </p>
+              <p>
+                In the interactive session, the command <code>/contract</code>
+                prints the entry, routes, proven properties, env reads, and
+                egress hosts. It then asks whether to require the proven
+                properties. The command <code>/contract drop</code> removes one
+                name.
+              </p>
+              <p>
+                Only <code>zttp expert</code> reads the list. The commands
+                <code>zttp check</code>, <code>zttp dev</code>,
+                <code>zttp build</code>, and <code>zttp deploy</code> ignore it.
               </p>
             </div>
           </details>

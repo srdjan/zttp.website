@@ -1,5 +1,13 @@
 # Evolution Log
 
+## Iteration 21: Required Properties on main
+
+The development section gains a second disclosure. It states that
+`requiredProperties` in `zttp.json` makes `zttp expert` refuse a change set that
+loses a listed property, and that `/contract` writes the list. No release
+carries the change yet. The update adds no routes or scripts. The sitemap
+`lastmod` already holds 2026-11-14.
+
 ## Iteration 20: Result Card on main
 
 The homepage names one development change that awaits release. The change is the

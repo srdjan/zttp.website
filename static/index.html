@@ -715,8 +715,8 @@ function handler(req: Request): Guardrails&lt;Response&gt; {
                 The host runs <code>zttp test</code> on
                 <code>tests/handler.test.jsonl</code> against a temporary copy
                 of the project that holds the proposed files. A failing or
-                unrunnable suite never refuses the change set. The developer
-                decides.
+                unrunnable suite never refuses the change set. The host stops a
+                run after 30 seconds. The developer decides.
               </p>
               <p>
                 The tests run only in an interactive session that asks for

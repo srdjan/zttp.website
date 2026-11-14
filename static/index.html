@@ -693,6 +693,46 @@ function handler(req: Request): Guardrails&lt;Response&gt; {
             </div>
           </details>
         </div>
+
+        <h3 class="z-development-heading" id="development">
+          On main, not released
+        </h3>
+        <p class="z-section-intro">
+          This change is in the zttp repository on main. No release carries it
+          yet. The v0.27.0 download does not include it.
+        </p>
+        <div class="z-detail-grid" aria-labelledby="development" role="group">
+          <details class="z-page-detail">
+            <summary>Result card before approval</summary>
+            <div>
+              <p>
+                In <code>zttp expert</code>, each verified change set now shows
+                a result card before the question to apply it. The card names
+                the verdict, failing tests, lost and gained proof properties,
+                and contract changes. The diffs follow the card.
+              </p>
+              <p>
+                The host runs <code>zttp test</code> on
+                <code>tests/handler.test.jsonl</code> against a temporary copy
+                of the project that holds the proposed files. A failing or
+                unrunnable suite never refuses the change set. The developer
+                decides.
+              </p>
+              <p>
+                The tests run only in an interactive session that asks for
+                approval. The flags <code>--yes</code>, <code>--no-edit</code>,
+                <code>--print</code>, and <code>--goal</code> run no tests.
+                Contract route lines cover routes registered through
+                <code>zttp:router</code>.
+              </p>
+              <p>
+                A suite is only as strong as its rows. The command
+                <code>zttp gen-tests</code> writes rows that check the status
+                code of each proven path.
+              </p>
+            </div>
+          </details>
+        </div>
       </section>
 
       <section class="z-section z-final-cta" id="install">

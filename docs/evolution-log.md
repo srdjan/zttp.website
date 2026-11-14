@@ -1,5 +1,15 @@
 # Evolution Log
 
+## Iteration 20: Result Card on main
+
+The homepage names one development change that awaits release. The change is the
+result card in `zttp expert` and the test run before approval. A new disclosure
+states the limits: tests run only in an interactive session with the asking
+policy, and a failing suite never refuses a change set.
+
+The release version remains 0.27.0. The update adds no routes or scripts. The
+sitemap records the content change on 2026-11-14.
+
 ## Iteration 19: Grouped Development Changes and Upgrade Guidance
 
 The homepage separates unreleased changes into five native disclosures. The

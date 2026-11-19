@@ -1,5 +1,13 @@
 # Evolution Log
 
+## Iteration 22: The Enforced Source Profile on main
+
+The development section gains a third disclosure. It states that the compiler
+refuses each form that `docs/ts-restrictions.md` lists, with the listed code, in
+`zts check` and in every build path, and it names four refusals and two admitted
+forms as examples. No release carries the change yet. The update adds no routes
+or scripts. The sitemap records the content change on 2026-11-19.
+
 ## Iteration 21: Required Properties on main
 
 The development section gains a second disclosure. It states that

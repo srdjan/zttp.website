@@ -756,6 +756,31 @@ function handler(req: Request): Guardrails&lt;Response&gt; {
               </p>
             </div>
           </details>
+
+          <details class="z-page-detail">
+            <summary>The full source profile is enforced</summary>
+            <div>
+              <p>
+                The compiler now refuses each form that
+                <code>docs/ts-restrictions.md</code> lists, with the listed
+                code. <code>zts check</code> and every build path apply the same
+                refusals. A handler that passed before can now be refused.
+              </p>
+              <p>
+                Examples: a <code>for...of</code> over a string or a record
+                (ZTS218), an arrow that is not a direct call argument (ZTS072),
+                <code>JSON.parse</code> (use <code>zttp:json</code>), and a
+                top-level initializer that passes a callback (ZTS630). A
+                <code>match</code> arm that no value reaches is an error.
+              </p>
+              <p>
+                A function body can now call a function that the module
+                declares further down, so mutual recursion passes.
+                <code>FetchOptions</code> needs
+                <code>import type</code> from <code>zttp:fetch</code>.
+              </p>
+            </div>
+          </details>
         </div>
       </section>
 

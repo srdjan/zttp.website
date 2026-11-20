@@ -327,6 +327,13 @@ function handler(req: Request): Guardrails&lt;Response&gt; {
                 one guarantee provable and gives the agent fewer wrong ways to
                 write code.
               </p>
+              <p>
+                In development, handlers use TypeScript <code>type</code> aliases
+                and import <code>nominal</code>, <code>match</code>, and
+                <code>assert</code> from <code>zttp:core</code>. Generated editor
+                declarations support those calls. The zts compiler also checks
+                the handler against the restricted profile.
+              </p>
               <a
                 href="https://github.com/srdjan/zttp/blob/main/docs/restrictions-to-proofs.md"
                 target="_blank"
